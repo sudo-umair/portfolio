@@ -371,10 +371,10 @@ export const projectsData: z.input<typeof projectSchema>[] = [
   {
     slug: "salathub",
     name: "SalatHub",
-    tagline: "Mosque platform: web, Android and Android TV",
+    tagline: "Mosque platform: web, iOS, Android and Android TV",
     summary:
-      "Mosque management platform (formerly PrayerBox): a web console for masjid admins, full-screen prayer-time displays that run 24/7 on masjid screens, the SalatHub TV app, and the Alkhairia mobile app for worshippers. Both apps are on Google Play.",
-    platforms: ["web", "android", "android-tv"],
+      "Mosque management platform (formerly PrayerBox): a web console for masjid admins, full-screen prayer-time displays that run 24/7 on masjid screens, the SalatHub TV app, and the Alkhairia mobile app for worshippers. Alkhairia is on the App Store and Google Play; SalatHub TV is on Google Play.",
+    platforms: ["web", "ios", "android", "android-tv"],
     client: "Alkhairia",
     via: "Codejunkie",
     role: "Lead developer",
@@ -399,12 +399,13 @@ export const projectsData: z.input<typeof projectSchema>[] = [
       "One Supabase backend serving four clients: the admin console, browser displays, the SalatHub TV app and the Alkhairia mobile app.",
       "Screen codes act as bearer credentials: displays read only through SECURITY DEFINER functions, with anonymous table access fully revoked in a two-phase rollout.",
       "Prayer-time change alerts that compare old and new settings against the same data, after false alerts showed up in production.",
-      "Alkhairia mobile app (part of SalatHub, Android): follow masjids by location, search or QR code, a combined feed, push alerts and local prayer reminders that keep working offline.",
+      "Alkhairia mobile app (part of SalatHub, iOS and Android): follow masjids by location, search or QR code, a combined feed, push alerts and local prayer reminders that keep working offline.",
       "SalatHub TV (Android TV): a WebView shell with D-pad focus management, network recovery and hourly OTA updates for unattended screens.",
       "Displays also run on older TV boxes (back to Chrome 83) and keep showing the last good data when offline.",
     ],
     links: [
       { label: "SalatHub website", href: "https://salathub.alkhairia.org" },
+      { label: "Alkhairia on the App Store", href: "https://apps.apple.com/app/id6839119309" },
       { label: "Alkhairia on Google Play", href: "https://play.google.com/store/apps/details?id=com.alkhairia.dhikr" },
       { label: "SalatHub TV on Google Play", href: "https://play.google.com/store/apps/details?id=com.alkhairi.salathub" },
     ],
@@ -418,7 +419,7 @@ export const projectsData: z.input<typeof projectSchema>[] = [
             { name: "Admin console", detail: "React 19 SPA on Vercel. Masjid admins and moderators manage content, screens and prayer settings." },
             { name: "Display screens", detail: "The same SPA at /display, built for Chrome 83. Offline-first PWA for TVs and browsers." },
             { name: "SalatHub TV", detail: "Android TV app: Expo, react-native-tvos and a WebView around the display. Hourly OTA updates." },
-            { name: "Alkhairia mobile app", detail: "Part of SalatHub. Android app on Expo SDK 57. Follow masjids, feed, push alerts and local prayer reminders." },
+            { name: "Alkhairia mobile app", detail: "Part of SalatHub. iOS and Android app on Expo SDK 57. Follow masjids, feed, push alerts and local prayer reminders." },
           ],
         },
         {
