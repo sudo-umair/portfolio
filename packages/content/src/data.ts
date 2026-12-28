@@ -502,6 +502,22 @@ export const projectsData: z.input<typeof projectSchema>[] = [
     ],
     media: [
       {
+        src: "/work/salathub/tv-prayer-display.webp",
+        alt: "SalatHub TV showing Masjid Ayesha Khairia's prayer times in a gold and navy Islamic theme, with the live clock and the next prayer.",
+        device: "tv",
+        width: 1920,
+        height: 1080,
+        caption: "SalatHub TV on Android TV, in the masjid's own theme.",
+      },
+      {
+        src: "/work/salathub/alkhairia-now.webp",
+        alt: "Alkhairia's home screen: the next jamaat at Masjid Ayesha Khairia, the day's five prayers on an arc, a heart check-in and today's path.",
+        device: "phone",
+        width: 1206,
+        height: 2622,
+        caption: "Alkhairia's home: the next jamaat and today's practice.",
+      },
+      {
         src: "/work/salathub/tv-code-entry.webp",
         alt: "SalatHub TV's first screen, asking for the masjid's 7-character screen code, with an empty field.",
         device: "tv",
@@ -517,22 +533,6 @@ export const projectsData: z.input<typeof projectSchema>[] = [
         width: 540,
         height: 1174,
         caption: "Find a masjid and follow it; its times are saved for offline use.",
-      },
-      {
-        src: "/work/salathub/tv-prayer-display.webp",
-        alt: "SalatHub TV showing Masjid Ayesha Khairia's prayer times in a gold and navy Islamic theme, with the live clock and the next prayer.",
-        device: "tv",
-        width: 1920,
-        height: 1080,
-        caption: "SalatHub TV on Android TV, in the masjid's own theme.",
-      },
-      {
-        src: "/work/salathub/alkhairia-now.webp",
-        alt: "Alkhairia's home screen: the next jamaat at Masjid Ayesha Khairia, the day's five prayers on an arc, a heart check-in and today's path.",
-        device: "phone",
-        width: 1206,
-        height: 2622,
-        caption: "Alkhairia's home: the next jamaat and today's practice.",
       },
       {
         src: "/work/salathub/tv-display.mp4",
