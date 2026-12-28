@@ -544,12 +544,13 @@ export const projectsData: z.input<typeof projectSchema>[] = [
         caption: "Slides rotate between prayer times, weather and the masjid's posts.",
       },
       {
-        src: "/work/salathub/display-portrait.webp",
-        alt: "A portrait display for a sample masjid: the clock, a countdown to the next iqamah and the day's prayer times.",
+        src: "/work/salathub/tv-portrait.mp4",
+        poster: "/work/salathub/tv-portrait-poster.webp",
+        alt: "Madni Masjid's portrait display rotating from prayer times to the weather, a QR code for following the masjid and an ayah.",
         device: "tv-portrait",
         width: 540,
         height: 960,
-        caption: "Displays run in portrait too (sample masjid).",
+        caption: "Portrait screens too, with a QR code to follow the masjid.",
       },
       {
         src: "/work/salathub/admin-prayer-times.webp",
