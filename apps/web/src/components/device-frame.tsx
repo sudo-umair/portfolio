@@ -29,6 +29,14 @@ export function DeviceFrame({ device, children }: { device: Device; children: Re
     );
   }
 
+  if (device === "tv-portrait") {
+    return (
+      <div className="overflow-hidden rounded-md bg-bezel p-2">
+        <div className="overflow-hidden bg-bg">{children}</div>
+      </div>
+    );
+  }
+
   return (
     <div className="overflow-hidden rounded-lg border-[3px] border-bezel bg-bezel">
       <div aria-hidden className="flex gap-1.5 px-2.5 py-2">

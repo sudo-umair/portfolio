@@ -8,12 +8,14 @@ const itemWidth = {
   browser: "w-full lg:w-[calc(66.666%-1.5rem)]",
   tv: "w-full lg:w-[calc(66.666%-1.5rem)]",
   phone: "w-[calc(50%-1rem)] sm:w-[15rem]",
+  "tv-portrait": "w-[calc(50%-1rem)] sm:w-[15rem]",
 } as const;
 
 const imageSizes = {
   browser: "(min-width: 1024px) 66vw, 100vw",
   tv: "(min-width: 1024px) 66vw, 100vw",
   phone: "(min-width: 640px) 240px, 50vw",
+  "tv-portrait": "(min-width: 640px) 240px, 50vw",
 } as const;
 
 export function MediaGallery({ media }: { media: Media[] }) {

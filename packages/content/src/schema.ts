@@ -68,7 +68,7 @@ export const decisionSchema = z.object({
 export const mediaSchema = z.object({
   src: z.string().regex(/^\/.+\.(png|jpe?g|webp|avif|mp4|webm)$/),
   alt: z.string(),
-  device: z.enum(["phone", "tv", "browser"]),
+  device: z.enum(["phone", "tv", "tv-portrait", "browser"]),
   /** Intrinsic size of the file, for the aspect ratio. */
   width: z.number().int().positive(),
   height: z.number().int().positive(),
