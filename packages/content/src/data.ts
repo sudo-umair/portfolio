@@ -814,7 +814,7 @@ export const projectsData: z.input<typeof projectSchema>[] = [
 
 export const experienceData: z.input<typeof experienceSchema>[] = [
   {
-    title: "Mid-Senior Full Stack Engineer",
+    title: "Full Stack Engineer",
     org: "Codejunkie",
     location: "Islamabad, Pakistan",
     start: "2024-03",
@@ -822,8 +822,7 @@ export const experienceData: z.input<typeof experienceSchema>[] = [
       "Building production web platforms for clients such as Beyond Presence (AI avatars) and Frontline Global (travel safety).",
       "Full-stack features on Supabase and Firebase: auth, PostgreSQL, storage and real-time sync.",
       "Integrated Pakistan's FBR digital invoicing API into BetterBooks, an AI bookkeeping app: sandbox scenario testing, invoice validation and submission, and tax-rate and SRO lookups.",
-      "Cut load times by 30% and improved Lighthouse scores across apps.",
-      "Mentored 3+ junior developers and ran 100+ code reviews.",
+      "Mentored 3 junior developers and interns, and completed 100+ code reviews.",
     ],
     projects: ["beyond-presence", "salathub"],
   },
@@ -834,10 +833,10 @@ export const experienceData: z.input<typeof experienceSchema>[] = [
     start: "2023-02",
     end: "2024-03",
     highlights: [
-      "Shipped 3+ React Native apps with thousands of users, including cureVision, an MDR-certified wound scanner.",
+      "Led the React Native app for cureVision, an MDR-certified handheld wound scanner.",
       "Native modules for a 3D camera, temperature sensor hardware and on-device ML.",
       "Built Equal Access, an accessibility-first React Native app for people with disabilities in Pakistan, in four languages with right-to-left layouts and adjustable text size.",
-      "Offline-first data flows with Redux and Zustand; 20+ features shipped and 200+ bugs fixed.",
+      "Offline-first data flows with Redux and Zustand.",
     ],
     projects: ["curevision"],
   },
@@ -847,7 +846,7 @@ export const experienceData: z.input<typeof experienceSchema>[] = [
     location: "Remote",
     start: "2021-08",
     highlights: [
-      "Delivered 15+ full-stack web and mobile apps for clients across industries.",
+      "Build web and mobile apps for clients, including Mailcamp, an email campaign platform I built solo.",
       "APIs and backends, plus React, React Native and Next.js frontends.",
     ],
     projects: ["mailcamp"],
