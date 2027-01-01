@@ -37,7 +37,7 @@ export const projectsData: z.input<typeof projectSchema>[] = [
     name: "Beyond Presence",
     tagline: "Real-time AI avatar platform",
     summary:
-      "Beyond Presence turns AI agents into hyper-realistic video avatars you can talk to in real time. I was the main frontend engineer for two years: I rebuilt Studio, the dashboard where customers create avatars and agents, built most of the browser call app, and built the Bey design system both of them use.",
+      "Beyond Presence turns AI agents into hyper-realistic video avatars you can talk to in real time. I was the main frontend engineer for two years: I rebuilt Studio, the dashboard where customers create avatars and agents, built the browser call app, and built the Bey design system both of them use.",
     platforms: ["web"],
     client: "Beyond Presence, Munich",
     via: "Codejunkie",
